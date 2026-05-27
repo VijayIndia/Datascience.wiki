@@ -2,7 +2,7 @@
 Software Name|Version
 --|--
 Python| 3.11
-Anaconda|
+Anaconda|24.1.2 (Running in Conda base version)
 
 **Python Commands:**
 
