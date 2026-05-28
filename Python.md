@@ -19,4 +19,10 @@ conda install plotly (Installing Plotly in Conda)<br>
 conda install gensim<br>
 conda install python-graphviz - Its used to Visualize Graph Tree, dask dataframe tree,DL models etc <br>
 pip3 install distance<br>
-conda install -c conda-forge fuzzywuzzy<br>
+conda install -c conda-forge fuzzywuzzy - Its helpful to validate matching strings<br>
+conda install conda-forge::imbalanced-learn<br>
+conda install main::spacy - Useful for NLP task<br>
+!python -m spacy download en_core_web_sm<br>
+conda install main::folium - This is used to display maps<br>
+conda install tensorflow - Its used for Deep Learning<br>
+conda install keras <br>
