@@ -11,4 +11,12 @@ python command | Usage
 pyenv versions | List all Python Env Versions
 pyenv activate superset | superset is an Virtual Env name here
 
- 
+
+**Following Packages Installed:**
+
+curl -O https://repo.anaconda.com/archive/Anaconda3-2024.02-1-MacOSX-arm64.sh (Installing Conda)<br>
+conda install plotly (Installing Plotly in Conda)<br>
+conda install gensim<br>
+conda install python-graphviz - Its used to Visualize Graph Tree, dask dataframe tree,DL models etc <br>
+pip3 install distance<br>
+conda install -c conda-forge fuzzywuzzy<br>
