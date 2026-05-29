@@ -35,3 +35,5 @@ import nltk<br> nltk.download('stopwords')<br>
 conda install conda-forge::scikit-multilearn<br>
 pip3 install arff<br>
 conda install conda-forge::scikit-surprise<br>
+conda install stellargraph::stellargraph - Not able to Install it <br>
+conda install main::tensorboard - To Visualize Logs of Tensorflow (This didnt work as expected)<br>
