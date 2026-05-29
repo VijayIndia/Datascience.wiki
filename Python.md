@@ -27,3 +27,11 @@ conda install main::folium - This is used to display maps<br>
 pip3 install tensorflow-macos - Its used for Deep Learning<br>
 pip3 install tensorflow-metal - Its used for Deep Learning<br>
 conda install keras <br>
+conda install conda-forge::prettytable<br>
+conda install conda-forge::xgboost<br>
+conda install conda-forge::gpxpy<br>
+conda install conda-forge::nltk<br>
+import nltk<br> nltk.download('stopwords')<br>
+conda install conda-forge::scikit-multilearn<br>
+pip3 install arff<br>
+conda install conda-forge::scikit-surprise<br>
