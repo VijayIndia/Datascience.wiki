@@ -24,8 +24,8 @@ conda install conda-forge::imbalanced-learn<br>
 conda install main::spacy - Useful for NLP task<br>
 !python -m spacy download en_core_web_sm<br>
 conda install main::folium - This is used to display maps<br>
-pip3 install tensorflow-macos - Its used for Deep Learning<br>
-pip3 install tensorflow-metal - Its used for Deep Learning<br>
+pip3 install tensorflow-macos - Its used CPU for Deep Learning<br>
+~~pip3 install tensorflow-metal - Its used for GPU Deep Learning~~<br>
 conda install keras <br>
 conda install conda-forge::prettytable<br>
 conda install conda-forge::xgboost<br>
