@@ -36,4 +36,4 @@ conda install conda-forge::scikit-multilearn<br>
 pip3 install arff<br>
 conda install conda-forge::scikit-surprise<br>
 conda install stellargraph::stellargraph - Not able to Install it as its not supported in Python 3.11 version <br>
-conda install main::tensorboard - To Visualize Logs of Tensorflow (This didnt work as expected)<br>
+conda install main::tensorboard - To Visualize Logs of Tensorflow (This didnt work as expected as we are using TF2 whereas Instructor is using TF1) <br>
