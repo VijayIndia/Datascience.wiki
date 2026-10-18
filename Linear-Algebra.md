@@ -16,6 +16,6 @@ we use Pythogoras formulae to calculate the distance from Pt1 to Pt2
 
 $d = \sqrt{(a1-b1)^2 + (a2-b2)^2}$ // This is for 2 dimension<br>
 $d = \sqrt{(a1-b1)^2 + (a2-b2)^2 + (a3-b3)^2}$ // This is for 3 dimension<br>
-$d = \sqrt{(a1-b1)^2 + (a2-b2)^2 + (a3-b3)^2 + (an-bn)^2 }$ // This is for n dimension<br>
+$d = \sqrt{(a1-b1)^2 + (a2-b2)^2 + (a3-b3)^2 + (an-bn)^2 }$ or $$d_{pq} = \sqrt{\sum_{i=1}^{n} (a_i - b_i)^2}$$// This is for n dimension<br>
 
 
