@@ -1,3 +1,16 @@
+# Why Linear Algebra:
+
+We can represent 2d,3d in geomentric forms , but dimensions greater than that will still follow the same rules .
+
+For Ex: Its represented for 2d (feature1, feature2 are seperated by line)
+ 
+<img width="583" height="407" alt="Screenshot 2026-10-18 at 1 27 13 PM" src="https://github.com/user-attachments/assets/008c6fd0-d330-479a-8fe1-bb692ce707af" />
+
+Its represented for 3d (feature1, feature2 are seperated by plane)
+ 
+<img width="525" height="519" alt="Screenshot 2026-10-18 at 1 27 50 PM" src="https://github.com/user-attachments/assets/02b5a749-c129-493f-90ac-93181414c753" />
+
+
 # Distance from Origin to Pt:
 
 <img width="529" height="420" alt="Screenshot 2026-10-18 at 12 58 51 PM" src="https://github.com/user-attachments/assets/6fb94c8a-0f1c-4d95-a801-77399f3d700f" />
