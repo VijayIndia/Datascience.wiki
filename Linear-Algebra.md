@@ -62,3 +62,4 @@ the above can also be represented as ax+by+c <br>
 when we extend the above formulae to n dimensions , instead of representing x,y , we represent as x1,x2  as ax1+by1+c=0 <br>
 Also we will represent constants to n dimensions , instead of a,b,c ,we represent it as w1x1+w2y2+w0=0<br>
 
+For 3d , its plane its represented as ax+by+cz=0 which we represent it as w1x1+w2x2+w3z3=0<br>
