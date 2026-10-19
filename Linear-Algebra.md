@@ -47,3 +47,8 @@ so d  = a.b / ||b||
 Unit Vector : 
 
 $$\hat{\mathbf{a}} = \frac{\mathbf{a}}{\lVert \mathbf{a} \rVert}$$
+Ex: a = [3, 4]
+||a|| = \sqrt{3^2 + 4^2}$ = 5
+$$\hat{\mathbf{a}} = \frac{\mathbf{a}}{\lVert \mathbf{a} \rVert}$$
+(3/5 , 4/5) => (0.6,0.8)
+
