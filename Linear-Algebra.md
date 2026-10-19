@@ -19,7 +19,7 @@ we use Pythogoras formulae to calculate the distance from Origin to Pt
 
 $d = \sqrt{a^2 + b^2}$ // This is for 2 dimension<br>
 $d = \sqrt{a^2 + b^2 + c^2}$ // This is for 3 dimension<br>
-$d = \sqrt{a^2 + a^2 + a^2 + a^n}$ // This is for n dimension<br>
+$d = \sqrt{a1^2 + a2^2 + a3^2 + a^n}$ // This is for n dimension<br>
 
 # Distance between 2 Pts : 
  
