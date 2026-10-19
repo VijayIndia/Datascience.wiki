@@ -44,4 +44,6 @@ As we know a.b =  ||a|| ||b|| $\cos\theta$ <br>
 ||a|| $\cos\theta$ = a.b / ||b||  ---> Derivation 2 <br>
 so d  = a.b / ||b||
 
+Unit Vector : 
 
+$$\hat{\mathbf{a}} = \frac{\mathbf{a}}{\lVert \mathbf{a} \rVert}$$
