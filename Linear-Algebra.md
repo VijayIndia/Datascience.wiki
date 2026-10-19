@@ -51,4 +51,5 @@ Ex: a = [3, 4] <br>
 ||a|| = $\sqrt{3^2 + 4^2}$ = 5 <br>
 $$\hat{\mathbf{a}} = \frac{\mathbf{a}}{\lVert \mathbf{a} \rVert}$$ = (3/5 , 4/5) => (0.6,0.8)<br>
 $$\lVert\hat{\mathbf{a}}\rVert$$ = $\sqrt{0.6^2 + 0.8^2} = 1<br>
+$$\lVert\hat{\mathbf{a}}\rVert$$ has the same direction as a <br>
 Always $$\lVert\hat{\mathbf{a}}\rVert$$ = 1<br>
