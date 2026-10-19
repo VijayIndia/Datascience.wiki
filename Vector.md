@@ -19,6 +19,5 @@ $$\mathbf{c} = \mathbf{a} + \mathbf{b} = [a_1 + b_1,\ a_2 + b_2,\ \dots,\ a_n + 
 # Vector Multiplication in geometric representation: 
 
 a.b => a1b1+a2b2<br>
-a.b =>  ||a|| ||b|| $\cos\theta$ <br> where<br> &nbsp;&nbsp;&nbsp;&nbsp;||a|| is length of a (distance from origin),||a||= $\sqrt{a^2 + b^2}$<br> &nbsp;&nbsp;&nbsp;&nbsp;||b|| is length of b (distance from origin)<br>&nbsp;&nbsp;&nbsp;&nbsp; $$\theta = \cos^{-1}\left\lbrace \frac{a_1 b_1 + a_2 b_2}{\lVert \mathbf{a} \rVert \ \lVert \mathbf{b} \rVert} \right\rbrace$$<br>
-when $\theta$ = 90, then cos90 = 0 , a.b = 0  <br>
+a.b =>  ||a|| ||b|| $\cos\theta$ , when $\theta$ = 90, then cos90 = 0 , a.b = 0 , where<br> &nbsp;&nbsp;&nbsp;&nbsp;||a|| is length of a (distance from origin),||a||= $\sqrt{a1^2 + a2^2}$<br> &nbsp;&nbsp;&nbsp;&nbsp;||b|| is length of b (distance from origin)<br>&nbsp;&nbsp;&nbsp;&nbsp; $$\theta = \cos^{-1}\left\lbrace \frac{a_1 b_1 + a_2 b_2}{\lVert \mathbf{a} \rVert \ \lVert \mathbf{b} \rVert} \right\rbrace$$<br>
 <img width="613" height="451" alt="Screenshot 2026-10-18 at 4 16 16 PM" src="https://github.com/user-attachments/assets/18d97a87-54ba-424c-a929-6f72ae051b0a" />
