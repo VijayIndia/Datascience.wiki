@@ -37,18 +37,18 @@ $$ d = \frac{\mathbf{a} \cdot \mathbf{b}}{\lVert \mathbf{b} \rVert} $$
 
 <img width="533" height="361" alt="Screenshot 2026-10-18 at 4 54 35 PM" src="https://github.com/user-attachments/assets/619bc99f-3fce-4b2e-9e3d-3e23a9fa5279" />
 
-Calculation : 
+# Calculation : 
 
 d = ||a||  cos $\theta$  ---> Derivation 1 <br>
 As we know a.b =  ||a|| ||b|| $\cos\theta$ <br>
 ||a|| $\cos\theta$ = a.b / ||b||  ---> Derivation 2 <br>
 so d  = a.b / ||b||
 
-Unit Vector : 
+# Unit Vector : 
 
-$$\hat{\mathbf{a}} = \frac{\mathbf{a}}{\lVert \mathbf{a} \rVert}$$
-Ex: a = [3, 4]
-||a|| = \sqrt{3^2 + 4^2}$ = 5
-$$\hat{\mathbf{a}} = \frac{\mathbf{a}}{\lVert \mathbf{a} \rVert}$$
-(3/5 , 4/5) => (0.6,0.8)
-
+$\hat{\mathbf{a}} = \frac{\mathbf{a}}{\lVert \mathbf{a} \rVert}$ <br>
+Ex: a = [3, 4] <br>
+||a|| = $\sqrt{3^2 + 4^2}$ = 5 <br>
+$$\hat{\mathbf{a}} = \frac{\mathbf{a}}{\lVert \mathbf{a} \rVert}$$ = (3/5 , 4/5) => (0.6,0.8)<br>
+$$\lVert\hat{\mathbf{a}}\rVert$$ = $\sqrt{0.6^2 + 0.8^2} = 1<br>
+Always $$\lVert\hat{\mathbf{a}}\rVert$$ = 1<br>
