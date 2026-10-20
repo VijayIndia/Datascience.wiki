@@ -54,7 +54,7 @@ $$\lVert\hat{\mathbf{a}}\rVert$$ = $\sqrt{0.6^2 + 0.8^2} = 1<br>
 $$\lVert\hat{\mathbf{a}}\rVert$$ has the same direction as a <br>
 Always $$\lVert\hat{\mathbf{a}}\rVert$$ = 1<br>
 
-# Line : 
+# Line,Plane,HyperPlane : 
 
 For 2d line can be represented as y=mx+c ,<br> 
 the above can also be represented as ax+by+c <br>
@@ -66,3 +66,9 @@ Overall
 For 2d, its "line" its original formaulae y=mx+c, its represented as ax1+by1+c=0<br> 
 For 3d, its "plane" its original formaulae is ax+by+cz=0 , its represented as w1x1+w2x2+w3z3+w0=0<br>
 For nd, its "hyperplane" its original formulae is w1x1+w2x2+w3z3+wnzn+w0=0 , its represented as w0 + $\sum_{i=1}$ WiXi<br> 
+
+# Line,Plane,HyperPlane when c=0 : 
+
+For 2d, its "line" its original formaulae y=mx+c, its represented as ax1+by1=0<br> 
+For 3d, its "plane" its original formaulae is ax+by+cz=0 , its represented as w1x1+w2x2+w3z3=0<br>
+For nd, its "hyperplane" its original formulae is w1x1+w2x2+w3z3+wnzn=0 , its represented as $\sum_{i=1}$ WiXi<br> 
