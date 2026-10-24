@@ -44,6 +44,11 @@ Structure of Each Neural Network :
 
 <img width="1351" height="611" alt="Screenshot 2026-10-24 at 4 26 00 PM" src="https://github.com/user-attachments/assets/51a418ca-bda6-4790-b705-8f15cca61057" />
 
+d)Structured vs Unstructured Data: 
+
+|Structured data |Unstructured data|
+|--|--|
+|Databases||
 
 
 
