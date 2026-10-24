@@ -48,7 +48,7 @@ d)Structured vs Unstructured Data:
 
 |Structured data |Unstructured data|
 |--|--|
-|Databases||
+|Databases|Audio,Images,Text(because it needs to derive which is name, which is  product and which is question)|
 
 
 
