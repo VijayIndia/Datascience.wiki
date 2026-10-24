@@ -10,6 +10,8 @@ where Some Dendrites (Input neurons) are thicker and some are thinner , each den
 
 # What is Neural Networks :
  
-&nbsp;&nbsp;&nbsp; RELU function (Rectified Linear Unit)
+i) RELU function (Rectified Linear Unit)
 
-<img width="387" height="189" alt="Screenshot 2026-10-24 at 3 48 54 PM" src="https://github.com/user-attachments/assets/20306149-953a-440a-a3b2-839449ad05f5" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; It will be 0 at sometimes and suddenly takes off as shown in this image which is called as RELU function <br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;<img width="387" height="189" alt="Screenshot 2026-10-24 at 3 48 54 PM" src="https://github.com/user-attachments/assets/20306149-953a-440a-a3b2-839449ad05f5" />
