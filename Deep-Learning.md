@@ -40,4 +40,10 @@ c) Different Neural Networks used in different Scenarios : <br>
 
 <img width="1278" height="647" alt="Screenshot 2026-10-24 at 4 24 18 PM" src="https://github.com/user-attachments/assets/2e935f5a-bbb0-4306-871a-30c7433c5842" />
 
+Structure of Each Neural Network : 
+
+<img width="1351" height="611" alt="Screenshot 2026-10-24 at 4 26 00 PM" src="https://github.com/user-attachments/assets/51a418ca-bda6-4790-b705-8f15cca61057" />
+
+
+
 
