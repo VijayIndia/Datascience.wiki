@@ -36,6 +36,8 @@ Intermediate layer is automatically derived by Neural Network <br>
 
 Note : Only difference between Manual vs Neural Network derivation is for manual from 2 properties , we are deriving 1 factor, whereas in Neural network we are passing all the attributes (here all 4 attributes) to derive 1 factor which is mandatory for the neural network to figure it out<br> 
  
+c) Different Neural Networks used in different Scenarios : <br> 
 
+<img width="1278" height="647" alt="Screenshot 2026-10-24 at 4 24 18 PM" src="https://github.com/user-attachments/assets/2e935f5a-bbb0-4306-871a-30c7433c5842" />
 
 
