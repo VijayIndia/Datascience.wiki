@@ -55,8 +55,7 @@ e)Model Performance based on Scale <br>
 <img width="1286" height="658" alt="Screenshot 2026-10-24 at 5 03 00 PM" src="https://github.com/user-attachments/assets/76107a57-ecb0-4866-9a1e-ed8509a77951" />
 estion)|
 
-Advantage of Neural Network over Traditional ML : <br>
-
+f)Advantage of Neural Network over Traditional ML : <br>
 
 i)Traitional ML provides output as Sigmoid function (first graph below) vs Neural Networks RELU function (second graph below)
 
