@@ -48,7 +48,12 @@ d)Structured vs Unstructured Data:
 
 |Structured data |Unstructured data|
 |--|--|
-|Databases|Audio,Images,Text(because it needs to derive which is name, which is  product and which is question)|
+|Databases|Audio,Images,Text(because it needs to derive which is name, which is  product and which is qu
+
+e)Model Performance based on Scale <br>
+
+<img width="1286" height="658" alt="Screenshot 2026-10-24 at 5 03 00 PM" src="https://github.com/user-attachments/assets/76107a57-ecb0-4866-9a1e-ed8509a77951" />
+estion)|
 
 
 
