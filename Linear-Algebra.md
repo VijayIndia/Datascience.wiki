@@ -59,6 +59,9 @@ $$\lVert\hat{\mathbf{a}}\rVert$$ = $\sqrt{0.6^2 + 0.8^2} = 1<br>
 $$\lVert\hat{\mathbf{a}}\rVert$$ has the same direction as a <br>
 Always $$\lVert\hat{\mathbf{a}}\rVert$$ = 1<br>
 
+<img width="523" height="354" alt="Screenshot 2026-10-28 at 10 56 37 PM" src="https://github.com/user-attachments/assets/efa969aa-2e22-4e62-b781-6e0ac3f5fef3" />
+
+
 # Line,Plane,HyperPlane : 
 
 For 2d line can be represented as y=mx+c ,<br> 
