@@ -52,12 +52,14 @@ so d  = a.b / ||b||
 # Unit Vector : 
 
 $\hat{\mathbf{a}} = \frac{\mathbf{a}}{\lVert \mathbf{a} \rVert}$ <br>
+$$\|\hat{a}\| = \left\|\frac{1}{\|a\|}\, a\right\| = \frac{1}{\|a\|}\,\|a\| = 1$$ <br>
+Always $$\lVert\hat{\mathbf{a}}\rVert$$ = 1<br>
+Note : $$\lVert\hat{\mathbf{a}}\rVert$$ has the same direction as a <br>
+
 Ex: a = [3, 4] <br>
 ||a|| = $\sqrt{3^2 + 4^2}$ = 5 <br>
 $$\hat{\mathbf{a}} = \frac{\mathbf{a}}{\lVert \mathbf{a} \rVert}$$ = (3/5 , 4/5) => (0.6,0.8)<br>
-$$\lVert\hat{\mathbf{a}}\rVert$$ = $\sqrt{0.6^2 + 0.8^2} = 1<br>
-$$\lVert\hat{\mathbf{a}}\rVert$$ has the same direction as a <br>
-Always $$\lVert\hat{\mathbf{a}}\rVert$$ = 1<br>
+$$\lVert\hat{\mathbf{a}}\rVert$$ = $\sqrt{0.6^2 + 0.8^2}$ = 1<br>
 
 <img width="523" height="354" alt="Screenshot 2026-10-28 at 10 56 37 PM" src="https://github.com/user-attachments/assets/efa969aa-2e22-4e62-b781-6e0ac3f5fef3" />
 
