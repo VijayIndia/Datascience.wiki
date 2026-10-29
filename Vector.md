@@ -16,7 +16,7 @@ $$\mathbf{c} = \mathbf{a} + \mathbf{b} = [a_1 + b_1,\ a_2 + b_2,\ \dots,\ a_n + 
 &nbsp;&nbsp;&nbsp;&nbsp;it internally works in this way $$\mathbf{a} \cdot \mathbf{b} = \mathbf{a}^Tb$$<br>
 &nbsp;&nbsp;&nbsp;&nbsp;a.b = a is of shape (n,1) * b is of shape (1,n) // a is Transposed from (1,n) to (n,1)<br>
 
-# Vector Multiplication in geometric representation: 
+# Vector Multiplication in Coordinated geometric representation: 
 
 In a Vector we represent the dimensions in either row or column vector.Ex: Lets consider a row vector a=[a1,a2] ,if we represent in x-y graph axis ,It will be represented at the point (a1,a2), x axis=a1,y axis=a2 <br>
 
