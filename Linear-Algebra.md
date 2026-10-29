@@ -1,6 +1,6 @@
 # Why Linear Algebra:
 
-We can represent 2d,3d in geomentric forms , but dimensions greater than that can't be visually imagined ,but will still follow the same rules as 2d,3d.
+Linear Algebra can be represented in geometric form , so its easy to Visualize what we are doing.For EX: We can represent 2d,3d in geomentric forms , but dimensions greater than that can't be visually imagined ,but will still follow the same rules as 2d,3d.
 
 For Ex: Its represented for 2d (feature1, feature2 are seperated by line)
  
