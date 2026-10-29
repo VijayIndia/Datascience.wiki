@@ -20,6 +20,10 @@ $$\mathbf{c} = \mathbf{a} + \mathbf{b} = [a_1 + b_1,\ a_2 + b_2,\ \dots,\ a_n + 
 
 In a Vector we represent the dimensions in either row or column vector.Ex: Lets consider a row vector a=[a1,a2] ,if we represent in x-y graph axis ,It will be represented at the point (a1,a2), x axis=a1,y axis=a2 <br>
 
-a.b => a1b1+a2b2<br>
-a.b =>  ||a|| ||b|| $\cos\theta$ , when $\theta$ = 90, then cos90 = 0 , a.b = 0 , where<br> &nbsp;&nbsp;&nbsp;&nbsp;||a|| is length of a (distance from origin),||a||= $\sqrt{a1^2 + a2^2}$<br> &nbsp;&nbsp;&nbsp;&nbsp;||b|| is length of b (distance from origin)<br>&nbsp;&nbsp;&nbsp;&nbsp; $$\theta = \cos^{-1}\left\lbrace \frac{a_1 b_1 + a_2 b_2}{\lVert \mathbf{a} \rVert \ \lVert \mathbf{b} \rVert} \right\rbrace$$<br>
+a.b => a1b1+a2b2 -----> Equation1 Dot Product formula <br>
+a.b =>  ||a|| ||b|| $\cos\theta$ ----> Equation2 New formula we got from this diagram,<br> where<br> &nbsp;&nbsp;&nbsp;&nbsp;||a|| is length of a (distance from origin),<br> &nbsp;&nbsp;&nbsp;&nbsp;||b|| is length of b (distance from origin)<br>
+&nbsp;&nbsp;&nbsp;&nbsp; $$\theta = \cos^{-1}\left\lbrace \frac{a_1 b_1 + a_2 b_2}{\lVert \mathbf{a} \rVert \ \lVert \mathbf{b} \rVert} \right\rbrace$$<br>
+||a||= $\sqrt{a1^2 + a2^2}$ ---> Equation3 // we already know this from distance from origin<br>
+$$\theta = \cos^{-1}\left\lbrace \frac{a_1 b_1 + a_2 b_2}{\sqrt{a_1^2 + a_2^2}\,\sqrt{b_1^2 + b_2^2}} \right\rbrace$$<br>
+when $\theta$ = 90, then cos90 = 0 , a.b = 0 ,<br>
 <img width="613" height="451" alt="Screenshot 2026-10-18 at 4 16 16 PM" src="https://github.com/user-attachments/assets/18d97a87-54ba-424c-a929-6f72ae051b0a" />
