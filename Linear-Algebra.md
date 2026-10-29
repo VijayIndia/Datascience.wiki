@@ -34,15 +34,19 @@ $d = \sqrt{(a1-b1)^2 + (a2-b2)^2 + (a3-b3)^2 + (an-bn)^2 }$ or $$d_{pq} = \sqrt{
 # Projection of a on b:
 
 "d" in the below diagram is the Projection of a on b <br>
+
 $$ d = \frac{\mathbf{a} \cdot \mathbf{b}}{\lVert \mathbf{b} \rVert} $$ <br>
 
 <img width="533" height="361" alt="Screenshot 2026-10-18 at 4 54 35 PM" src="https://github.com/user-attachments/assets/619bc99f-3fce-4b2e-9e3d-3e23a9fa5279" />
 
 # Calculation : 
 
-d = ||a||  cos $\theta$  ---> Derivation 1 <br>
-As we know a.b =  ||a|| ||b|| $\cos\theta$ <br>
-||a|| $\cos\theta$ = a.b / ||b||  ---> Derivation 2 <br>
+d = ||a||  cos $\theta$  ---> Equation1 // Derived from Right angle trignomentry<br> 
+
+$$ \cos\theta = \frac{\text{adjacent}}{\text{hypotenuse}} = \frac{d}{\|a\|} $$ <br>
+
+As we know a.b =  ||a|| ||b|| $\cos\theta$ ---> Equation2 // Derived from Vector Dot Multiplication in Coordinated Geomentry<br>
+||a|| $\cos\theta$ = a.b / ||b||   <br>
 so d  = a.b / ||b||
 
 # Unit Vector : 
