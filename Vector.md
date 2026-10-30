@@ -9,7 +9,7 @@ Given $$\mathbf{a} = [a_1, a_2, \dots, a_n]$$, $$\mathbf{b} = [b_1, b_2, \dots, 
 $$\mathbf{c} = \mathbf{a} + \mathbf{b} = [a_1 + b_1,\ a_2 + b_2,\ \dots,\ a_n + b_n]$$
 
 # Vector Multiplication: 
- Vector Multiplication we use is called as `Dot Multiplication`<br>
+ Vector Multiplication we use is called as `Dot Multiplication` , its represented as angle between points(costheta) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;a = [a1,a2,a3,....an], a is of shape(1,n)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;b = [b1,b2,b3,....bn], b is of shape(1,n)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;a.b = [(a1*b1)+(a2*b2)+(a3*b3)+(a4*b4)....(an*bn)] = $$\mathbf \sum_{i=1}^{n} a_i b_i$$ <br>
