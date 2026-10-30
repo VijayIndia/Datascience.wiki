@@ -26,4 +26,9 @@ a.b => a1b1+a2b2 -----> Equation2 Dot Product formula <br>
 ||a||= $\sqrt{a1^2 + a2^2}$ ---> Equation3 // we already know this from distance from origin<br>
 $$\theta = \cos^{-1}\left\lbrace \frac{a_1 b_1 + a_2 b_2}{\sqrt{a_1^2 + a_2^2}\,\sqrt{b_1^2 + b_2^2}} \right\rbrace$$<br>
 when $\theta$ = 90, then cos90 = 0 , a.b = 0 ,<br>
-<img width="613" height="451" alt="Screenshot 2026-10-18 at 4 16 16 PM" src="https://github.com/user-attachments/assets/18d97a87-54ba-424c-a929-6f72ae051b0a" />
+when a.a = ||a||^2<br><br>
+a.b representation<br>
+<img width="613" height="451" alt="Screenshot 2026-10-18 at 4 16 16 PM" src="https://github.com/user-attachments/assets/18d97a87-54ba-424c-a929-6f72ae051b0a" /><br><br>
+a.a Representation:<br>
+<img width="387" height="264" alt="Screenshot 2026-10-30 at 8 35 21 AM" src="https://github.com/user-attachments/assets/d100baa9-733f-425d-92ce-3f6e279cfe31" />
+
