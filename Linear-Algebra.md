@@ -82,3 +82,6 @@ For nd, its "hyperplane" its original formulae is w1x1+w2x2+w3x3+wnxn+w0=0 , its
 For 2d, its "line" its original formaulae y=mx+c, its represented as ax1+bx2=0<br> 
 For 3d, its "plane" its original formaulae is ax+by+cz=0 , its represented as w1x1+w2x2+w3x3=0<br>
 For nd, its "hyperplane" its original formulae is w1x1+w2x2+w3z3+wnzn=0 , its represented as $\sum_{i=1}$ $w_i x_i$  = $\mathbf{w}^T \mathbf{x}$ <br> 
+
+<img width="850" height="432" alt="Screenshot 2026-10-30 at 8 34 27 PM" src="https://github.com/user-attachments/assets/0c146d7b-9d34-4a1e-9448-012af77d365a" />
+
