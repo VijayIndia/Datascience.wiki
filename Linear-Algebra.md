@@ -90,7 +90,9 @@ Now according to the above image, if line passes through (0,0) , m actually beco
 
 For 2d, its "line" its original formaulae y=mx+c, its represented as ax1+bx2=0<br> 
 For 3d, its "plane" its original formaulae is ax+by+cz=0 , its represented as w1x1+w2x2+w3x3=0<br>
-For nd, its "hyperplane" its original formulae is w1x1+w2x2+w3z3+wnzn=0 , its represented as $\sum_{i=1}$ $w_i x_i$  = $\mathbf{w}^T \mathbf{x}$ <br> 
+For nd, its "hyperplane" its original formulae is w1x1+w2x2+w3z3+wnzn=0 , its represented as $\sum_{i=1}$ $w_i x_i$  = $\mathbf{w}^T \mathbf{x}$ <br>
+so overall its represented as $\displaystyle \prod_{i=1}^{n} x_i$ = w0 + $\sum_{i=1}$ $w_i x_i$ = \mathbf{w}^T \mathbf{x}$ <br> 
+<br> 
 
 
 
