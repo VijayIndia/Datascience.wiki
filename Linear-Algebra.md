@@ -67,7 +67,7 @@ $$\lVert\hat{\mathbf{a}}\rVert$$ = $\sqrt{0.6^2 + 0.8^2}$ = 1<br>
 # Line,Plane,HyperPlane : 
 
 For 2d line can be represented as y=mx+c ,<br> 
-the above can also be represented as ax+by+c=0 <br>
+the above can also be represented in General format of Line as ax+by+c=0 <br>
 
 when we extend the above formulae to n dimensions , instead of representing x,y , we represent as x1,x2  as ax1+bx2+c=0 <br>
 Also we will represent constants to n dimensions , instead of a,b,c ,we represent it as w1x1+w2x2+w0=0<br>
