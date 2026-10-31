@@ -73,7 +73,7 @@ when we extend the above formulae to n dimensions , instead of representing x,y 
 Also we will represent constants to n dimensions , instead of a,b,c ,we represent it as w1x1+w2x2+w0=0<br>
 
 Overall
-For 2d, its "line" its original formaulae y=mx+c, its represented as ax1+bx1+c=0<br> 
+For 2d, its "line" its original formaulae y=mx+c, its represented as ax1+bx2+c=0<br> 
 For 3d, its "plane" its original formaulae is ax+by+cz=0 , its represented as w1x1+w2x2+w3x3+w0=0<br>
 For nd, its "hyperplane" its original formulae is w1x1+w2x2+w3x3+wnxn+w0=0 , its represented as $\displaystyle \prod_{i=1}^{n} x_i$ = w0 + $\sum_{i=1}$ $w_i x_i$ = $w_0 + \mathbf{w}^T \mathbf{x}$ <br> 
 
