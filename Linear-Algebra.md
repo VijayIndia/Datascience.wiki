@@ -41,12 +41,12 @@ $$ d = \frac{\mathbf{a} \cdot \mathbf{b}}{\lVert \mathbf{b} \rVert} $$ <br>
 
 # Calculation : 
 
-d = ||a||  cos $\theta$  ---> Equation1 // Derived from Right angle trignomentry<br> 
+d = ||a||  cos $\theta$  ---> Equation1 // Derived from Right angle trignomentry based on the above image<br> 
 
 $$ \cos\theta = \frac{\text{adjacent}}{\text{hypotenuse}} = \frac{d}{\|a\|} $$ <br>
 
 As we know a.b =  ||a|| ||b|| $\cos\theta$ ---> Equation2 // Derived from Vector Dot Multiplication in Coordinated Geomentry<br>
-||a|| $\cos\theta$ = a.b / ||b||   <br>
+||a|| $\cos\theta$ = a.b / ||b|| ---> Based on Equation1 and Equation2  <br> 
 so d  = a.b / ||b||
 
 # Unit Vector : 
