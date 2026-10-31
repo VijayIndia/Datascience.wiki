@@ -81,11 +81,11 @@ For nd, its "hyperplane" its original formulae is w1x1+w2x2+w3x3+wnxn+w0=0 , its
 
 <img width="850" height="432" alt="Screenshot 2026-10-30 at 8 34 27 PM" src="https://github.com/user-attachments/assets/0c146d7b-9d34-4a1e-9448-012af77d365a" />
 
-Proof of why 2d(Line) when it passes through origin(0,0) it becomes 0,
+Proof of why 2d(Line) when it passes through origin(0,0) w0(c) becomes 0,
 
-General 2d formulae is w1x1+w2x2+w0 = 0 
-x2=-(w1x1/w2)-(w0/w2)
-Now according to the above image, if 
+General 2d formulae is w1x1+w2x2+w0 = 0 <br>
+x2=-(w1x1/w2)-(w0/w2)<br>
+Now according to the above image, if line passes through (0,0) , m actually becomes 0 <br>
 
 For 2d, its "line" its original formaulae y=mx+c, its represented as ax1+bx2=0<br> 
 For 3d, its "plane" its original formaulae is ax+by+cz=0 , its represented as w1x1+w2x2+w3x3=0<br>
