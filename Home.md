@@ -10,7 +10,7 @@ NLP           - Translation, Sentiment analysis, Chatbots and Summarization <br>
 
 # Download Videos from Telegram : 
 
-tdl login <br>
+tdl login -T code <br>
 tdl chat ls // Identify the id associated with that Group <br>
 tdl chat export -c 3961486725 -o videos.json // Download names of the chats,videos,images,pdf name from that group <br>
 tdl dl -f videos.json -d /Users/vijay/folder/  --continue --skip-same <br>
